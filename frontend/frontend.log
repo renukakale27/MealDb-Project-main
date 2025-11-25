@@ -1,0 +1,11 @@
+
+> themealdb-explorer-frontend@1.0.0 start
+> vite
+
+Port 3000 is in use, trying another one...
+Port 3001 is in use, trying another one...
+
+  VITE v4.5.14  ready in 2668 ms
+
+  ➜  Local:   http://localhost:3002/
+  ➜  Network: use --host to expose
